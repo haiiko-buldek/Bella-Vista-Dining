@@ -1,0 +1,244 @@
+/* File: assets/css/admin.css */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --green-900: #162B1F;
+    --green-800: #233E2E;
+    --gold-500: #C8A252;
+    --bg-main: #F8F5EE;
+    --text-dark: #182E22;
+    --text-muted: #5B6860;
+    --border-soft: #E0D8C8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+body.bvd-admin-body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-dark);
+    display: flex;
+    min-height: 100vh;
+    background:
+        linear-gradient(135deg, rgba(244, 240, 230, 0.72), rgba(226, 236, 228, 0.76)),
+        url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1920&q=80') center/cover fixed no-repeat !important;
+}
+
+/* Shared Botanical Greenery Sidebar */
+.bvd-admin-sidebar {
+    width: 255px;
+    background:
+        linear-gradient(180deg, rgba(20, 40, 29, 0.88), rgba(15, 31, 22, 0.93)),
+        url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80') center/cover no-repeat !important;
+    color: #FFFFFF;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    border-right: 1px solid #243F30;
+}
+
+.bvd-admin-brand {
+    padding: 26px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
+}
+
+.bvd-admin-brand h2 {
+    margin: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: #CDA34F;
+}
+
+.bvd-admin-brand span {
+    font-size: 0.72rem;
+    color: #A0B0A5;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.bvd-admin-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 22px;
+    color: #B4C4BA;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    font-size: 0.92rem;
+    font-weight: 500;
+}
+
+.bvd-admin-nav-link:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+}
+
+.bvd-admin-nav-link.is-active {
+    background: rgba(35, 62, 46, 0.88);
+    color: #FFFFFF;
+    border-left: 4px solid var(--gold-500);
+    font-weight: 600;
+}
+
+.bvd-admin-nav-link svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    opacity: 0.88;
+}
+
+.bvd-admin-logout {
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Main Content Area */
+.bvd-admin-main {
+    flex: 1;
+    padding: 32px 38px;
+    overflow-x: hidden;
+    max-width: 1540px;
+    background: transparent !important;
+}
+
+.page-header {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(24, 46, 34, 0.14);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.page-title span {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    color: #244D32;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.page-title h1 {
+    margin: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.35rem;
+    color: var(--text-dark);
+    font-weight: 700;
+    line-height: 1.1;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.75);
+}
+
+/* Frosted Glass Cards & Tables Across All Admin Screens */
+.card,
+.table-card,
+.kpi-card,
+.qr-verify-card,
+.welcome-banner,
+.tbl-card {
+    background: rgba(255, 255, 255, 0.90) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(24, 46, 34, 0.06);
+}
+
+.card {
+    padding: 24px 26px;
+}
+
+.bvd-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.86rem;
+}
+
+.bvd-table th {
+    background: rgba(244, 239, 228, 0.92);
+    padding: 12px 14px;
+    color: var(--text-dark);
+    font-weight: 700;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.bvd-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #F2EDE2;
+    vertical-align: middle;
+}
+
+.bvd-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Status Badges */
+.bvd-badge {
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.badge-pending {
+    background: #FDF1DD;
+    color: #9E6B1E;
+    border: 1px solid #F1D7A8;
+}
+
+.badge-confirmed {
+    background: #E6F4EC;
+    color: #1B6538;
+    border: 1px solid #B7E0C7;
+}
+
+.badge-cancelled {
+    background: #FBEAEA;
+    color: #9E2A2A;
+    border: 1px solid #ECC0C0;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.88rem;
+    background: #FFFFFF;
+    color: var(--text-dark);
+}

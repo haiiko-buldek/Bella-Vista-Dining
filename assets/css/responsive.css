@@ -1,0 +1,62 @@
+/* File: assets/css/responsive.css */
+@media (max-width: 1024px) {
+    .bvd-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bvd-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bvd-footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 860px) {
+    .bvd-nav-toggle {
+        display: flex;
+    }
+    .bvd-nav {
+        display: none;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background-color: var(--deep-green);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 22px;
+        border-bottom: 1px solid var(--border-gold);
+    }
+    .bvd-nav.is-open {
+        display: flex;
+    }
+    .bvd-grid-3,
+    .bvd-grid-2,
+    .bvd-montage-grid,
+    .bvd-steps-bar,
+    .bvd-tables-grid {
+        grid-template-columns: 1fr;
+    }
+    .bvd-hero h1 {
+        font-size: 2.35rem;
+    }
+    body.bvd-admin-body {
+        grid-template-columns: 1fr;
+    }
+    .bvd-admin-sidebar {
+        position: static;
+        height: auto;
+    }
+}
+
+@media (max-width: 540px) {
+    .bvd-grid-4,
+    .bvd-kpi-grid,
+    .bvd-footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .bvd-header-actions .bvd-icon-link {
+        padding: 6px 8px;
+        font-size: 0.76rem;
+    }
+}
